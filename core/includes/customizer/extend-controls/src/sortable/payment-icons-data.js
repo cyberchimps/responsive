@@ -101,6 +101,12 @@ export const PaymentSVGs = {
 			<path d="M19 4L13 12.5L19 15.5L25 12.5L19 4ZM13 13.5L19 20L25 13.5L19 16.5L13 13.5Z" fill="white"/>
 		</svg>
 	),
+	'nano': (
+		<svg width="100%" height="100%" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<rect width="38" height="24" rx="3" fill="#209CE9"/>
+			<path transform="translate(12 5) scale(0.5833)" d="m3.723 0 6.875 10.76H4.775v1.365h5.881l-1.76 2.73h-4.12v1.364h3.242L3.006 24h1.85l5.068-7.781h4.215L19.129 24h1.865l-4.941-7.781h3.232v-1.364h-4.1l-1.732-2.73h5.832V10.76h-5.803L20.45 0h-1.785l-6.588 10.107L5.627 0H3.723zm8.324 12.959 1.217 1.896h-2.451l1.234-1.896z" fill="white"/>
+		</svg>
+	),
 	'fab fa-alipay': (
 		<svg width="100%" height="100%" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 			<rect width="38" height="24" rx="3" fill="#00A0E9"/>
@@ -148,6 +154,7 @@ PaymentSVGs['money-bill'] = PaymentSVGs['fas fa-money-bill-wave'];
 PaymentSVGs['bitcoin'] = PaymentSVGs['fab fa-btc'];
 PaymentSVGs['btc'] = PaymentSVGs['fab fa-btc'];
 PaymentSVGs['ethereum'] = PaymentSVGs['fab fa-ethereum'];
+PaymentSVGs['xno'] = PaymentSVGs['nano'];
 PaymentSVGs['alipay'] = PaymentSVGs['fab fa-alipay'];
 PaymentSVGs['weixin'] = PaymentSVGs['fab fa-weixin'];
 PaymentSVGs['wechat-pay'] = PaymentSVGs['fab fa-weixin'];
@@ -211,6 +218,7 @@ export const ALL_ICONS_LIST = [
 	'fab fa-ethereum',
 
 	// --- Page 2: Additional Payments + Essential Communication (15 icons) ---
+	'nano',
 	'fab fa-alipay',
 	'fab fa-weixin',
 	'fas fa-university',
@@ -225,9 +233,9 @@ export const ALL_ICONS_LIST = [
 	'linkedin',
 	'youtube',
 	'tiktok',
-	'discord',
 
 	// --- Page 3: Popular Networks & Platforms (15 icons) ---
+	'discord',
 	'github',
 	'reddit',
 	'pinterest',
@@ -286,6 +294,7 @@ export const ICON_LABELS = {
 	'fas fa-money-bill-wave': 'Cash / Money',
 	'fab fa-btc': 'Bitcoin',
 	'fab fa-ethereum': 'Ethereum',
+	'nano': 'Nano (XNO)',
 	'fab fa-alipay': 'Alipay',
 	'fab fa-weixin': 'WeChat Pay',
 	'fas fa-university': 'Bank Transfer',
@@ -342,6 +351,7 @@ export const ICON_LABELS = {
 export const ICON_SEARCH_TERMS = {
 	'fab fa-btc': 'bitcoin btc crypto',
 	'fab fa-ethereum': 'ethereum eth crypto',
+	'nano': 'nano xno crypto',
 	'fab fa-weixin': 'wechat weixin pay',
 	'fas fa-university': 'bank transfer wire direct checkout',
 	'fas fa-wallet': 'wallet purse payment',
